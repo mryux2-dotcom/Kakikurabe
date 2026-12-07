@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit(CLAUDE.md)",
+      "Edit(docs/**)"
+    ]
+  }
+}
